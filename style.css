@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    height: 180px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: rgba(173, 216, 230, 0.576);
+    border-radius: 5px;
+    padding: 15px;
+    align-items: center;
+    border: 1.5px solid black;
+}
+
+#generatePass{
+    border-radius: 15px;
+    width: 130px;
+}
+
+input{
+    border-radius: 5px;
+}
+
